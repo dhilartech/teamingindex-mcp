@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.teamingindex/teamingindex",
+  "title": "TeamingIndex",
+  "description": "Find and vet U.S. federal, defense and aerospace teaming partners, recompetes and live RFPs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://teamingindex.com/developers#mcp",
+  "repository": {
+    "url": "https://github.com/dhilartech/teamingindex-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://teamingindex.com/api/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Your TeamingIndex organization API key (ti_live_...), created in Dashboard > API keys. TeamingIndex is 100% free for everyone. Usage limits apply.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
